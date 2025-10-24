@@ -11,6 +11,21 @@ This repository contains a comprehensive "Hello World" notebook that demonstrate
 - **UV** package manager for Python
 - **VS Code** with Jupyter extension (recommended)
 
+### 🔧 Optional Prerequisites (Recommended)
+
+For the full experience with Azure AI Foundry Agent Service examples, create these three specialized agents in your Azure AI Foundry project:
+
+1. **Bing Grounding Agent**: For web search and real-time information retrieval
+   - [📖 How to create a Bing Grounding Agent](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/how-to/tools/bing-grounding)
+
+2. **Code Interpreter Agent**: For executing Python code and data analysis
+   - [📖 How to create a Code Interpreter Agent](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/how-to/tools/code-interpreter)
+
+3. **Fabric Agent**: For integration with Microsoft Fabric data platform
+   - [📖 How to create a Fabric Agent](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/how-to/tools/fabric?pivots=portal)
+
+After creating these agents, note down their Agent IDs for use in the environment configuration.
+
 ## 🚀 Setup Instructions
 
 ### Step 1: Clone the Microsoft Agent Framework Repository
@@ -86,6 +101,11 @@ source .venv/bin/activate
    
    # Azure AI Foundry Configuration
    AZURE_AI_PROJECT_CONNECTION_STRING=your_project_connection_string
+   
+   # EXISTING AI FOUNDRY AGENT SERVICE AGENTS (Optional - for advanced examples)
+   BING_AGENT_ID=your_bing_agent_asst_ID
+   CODER_AGENT_ID=your_coder_agent_asst_ID
+   FABRIC_AGENT_ID=your_fabric_agent_asst_ID
    
    # Other required configurations...
    ```
